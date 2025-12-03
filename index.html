@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Editor</h1>
+        
+        <div class="upload-section">
+            <input id="fileBrowser" type="file" accept="image/*">
+            <label for="fileBrowser" class="upload-btn">Choose Image</label>
+        </div>
+
+        <div class="controls">
+            <div class="button-group">
+                <button id="btnOriginal" class="btn" disabled>Original</button>
+                <button id="btnGrayscale" class="btn" disabled>Grayscale</button>
+                <button id="btnSepia" class="btn" disabled>Sepia</button>
+                <button id="btnNegative" class="btn" disabled>Negative</button>
+                <button id="btnPixelate" class="btn" disabled>Pixelate</button>
+                <button id="btnDownload" class="btn btn-download" disabled>Download</button>
+            </div>
+
+            <div class="slider-group">
+                <label for="brightnessSlider">Brightness:</label>
+                <input id="brightnessSlider" type="range" min="-100" max="100" value="0" disabled>
+                <span id="brightnessValue">0</span>
+            </div>
+
+            <div class="color-picker">
+                <label>Color Picker:</label>
+                <div id="colorDisplay" class="color-display"></div>
+                <span id="colorValue">Hover over image</span>
+            </div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="visibleCanvas"></canvas>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
